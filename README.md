@@ -27,3 +27,8 @@ if the agent is named fampower in chat:
 @fampower, who has cleared their dues?
 
 @fampower, who is notoriously late in paying their dues?
+
+1. Payment Flow:
+Member pays → Buni API → Webhook → Your System → Supabase
+2. WhatsApp Query Flow:
+WhatsApp Message → AI Agent → Query Functions → Supabase → Response
