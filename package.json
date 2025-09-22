@@ -1,0 +1,25 @@
+{
+  "name": "admin-assistant",
+  "version": "1.0.0",
+  "description": "Admin assistant is an agent that can be used for customer support. Roles will include: 1.) Access to agreed upon information. 2.) Access to the constitution and its dictates 3.) Accounting and management of member contributions",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "dev": "nodemon --exec ts-node src/app.ts",
+    "start": "ts-node src/app.ts",
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.5.2",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}

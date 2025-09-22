@@ -39,3 +39,17 @@ Before starting, make sure you have:
 Node.js (v16 or higher) installed
 Basic understanding of JavaScript/TypeScript
 A code editor (VS Code recommended)
+### Running:
+# Create project directory
+mkdir group-admin-agent
+cd group-admin-agent
+
+# Initialize npm project
+npm init -y
+
+# Install dependencies
+npm install express
+npm install -D typescript @types/node @types/express ts-node nodemon
+
+# Create TypeScript config
+npx tsc --init
