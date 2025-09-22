@@ -32,3 +32,10 @@ if the agent is named fampower in chat:
 Member pays → Buni API → Webhook → Your System → Supabase
 2. WhatsApp Query Flow:
 WhatsApp Message → AI Agent → Query Functions → Supabase → Response
+###Development stage1 : Preparation of the webhook to automate transactions, and persist them to database
+🛠 Prerequisites
+Before starting, make sure you have:
+
+Node.js (v16 or higher) installed
+Basic understanding of JavaScript/TypeScript
+A code editor (VS Code recommended)
